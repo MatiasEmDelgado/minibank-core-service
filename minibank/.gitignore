@@ -1,0 +1,13 @@
+# Compilación de Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Archivos de entornos e IDEs (NUNCA subir a Git)
+.env
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
