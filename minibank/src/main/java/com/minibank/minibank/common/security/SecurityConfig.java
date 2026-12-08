@@ -83,12 +83,13 @@ public class SecurityConfig {
                 "Authorization",
                 "Content-Type",
                 "Idempotency-Key",
+                "X-Correlation-Id",
                 "X-Requested-With",
                 "Accept"
         ));
 
         // Headers de respuesta que el frontend tiene permiso de leer
-        configuration.setExposedHeaders(List.of("Authorization", "Idempotency-Key"));
+        configuration.setExposedHeaders(List.of("Authorization", "Idempotency-Key","X-Correlation-Id"));
 
         // Permite credenciales (útil si más adelante viajan cookies o encabezados de autorización)
         configuration.setAllowCredentials(true);

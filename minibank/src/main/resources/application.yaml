@@ -18,3 +18,7 @@ app:
 jwt:
   secret: ${JWT_SECRET}
   expiration-minutes: ${JWT_EXPIRATION_MINUTES:30}
+
+logging:
+  pattern:
+    level: "%5p [${spring.application.name:core-service},%X{correlationId:-no-corr-id}]"

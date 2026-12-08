@@ -1,5 +1,6 @@
 package com.minibank.minibank.transaction;
 
+import org.springframework.test.context.ActiveProfiles;
 import tools.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -22,6 +23,7 @@ import static org.springframework.security.test.web.servlet.request.SecurityMock
 import com.minibank.minibank.common.exception.AccountNotFoundException; // O tu excepción 404 equivalente
 
 @SpringBootTest
+@ActiveProfiles("test")
 @AutoConfigureMockMvc
 class TransactionControllerTest {
 
