@@ -52,7 +52,9 @@ public class TransactionService {
     @Transactional
     public TransactionResponse deposit(Long accountId, DepositRequest request) {
 
-        Account account = accountService.getEntityById(accountId);
+        //Account account = accountService.getEntityById(accountId);
+
+        Account account = accountRepository.findByIdForUpdate(accountId).orElseThrow(() -> new AccountNotFoundException(accountId));;
 
         Long currentUserId = SecurityUtils.getCurrentUserId();
         boolean isAdmin = SecurityUtils.hasRole("ADMIN");
